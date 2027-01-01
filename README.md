@@ -23,4 +23,4 @@ you when a new version is out and links to the download.
 ---
 
 For development: `npm install`, `npm start` (the app), `npm test`, `npm run dist:win` (installer in `dist/`). A release is
-built by pushing a tag (`git tag v1.0.1 && git push --tags`, see `.github/workflows/release.yml`). See CLAUDE.md.
+built by pushing a tag (`git tag v1.0.1 && git push --tags`, see `.github/workflows/release.yml`).
